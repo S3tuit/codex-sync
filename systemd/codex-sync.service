@@ -1,0 +1,13 @@
+[Unit]
+Description=Exchange encrypted Codex sessions
+After=network-online.target
+
+[Service]
+Type=oneshot
+UMask=0077
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 %h/.local/bin/codex-sync sync
+TimeoutStartSec=30min
+Restart=on-failure
+RestartSec=5min
+RestartPreventExitStatus=2 3

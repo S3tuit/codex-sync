@@ -1,0 +1,11 @@
+[Unit]
+Description=Sync Codex at user startup and every hour
+
+[Timer]
+OnStartupSec=15s
+OnCalendar=hourly
+Persistent=true
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target

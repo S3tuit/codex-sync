@@ -1,0 +1,16 @@
+# Allow only the tool, tests, units and documentation in this public checkout.
+# Keep local keys, credentials, transcripts and recovery artifacts private.
+*
+!/.gitignore
+!/README.md
+!/codex_sync.py
+!/conversations.py
+!/memory_sync.py
+!/snapshots.py
+!/sync_store.py
+!/test_sync.py
+!/test_recovery.py
+!/codex-sync.bash
+!/systemd/
+!/systemd/codex-sync.service
+!/systemd/codex-sync.timer
